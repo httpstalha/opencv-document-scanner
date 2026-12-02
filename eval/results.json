@@ -1,0 +1,9 @@
+{
+  "n_photos": 30,
+  "detection_rate": 1.0,
+  "detected": 30,
+  "mean_corner_error_fraction_of_diagonal": 0.0039,
+  "max_corner_error_fraction_of_diagonal": 0.005,
+  "mean_input_sharpness": 156.6,
+  "mean_output_sharpness": 12424.08
+}
